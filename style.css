@@ -299,4 +299,9 @@ header,
     font-size: 1em;        /* Smaller subheading font */
     margin-bottom: 8px;
   }
+  .card {
+    width: 220px;          /* Smaller cards */
+    margin: 0 10px;       /* Less space between cards */
+    padding: 15px;        /* Less padding inside cards */
+  }
 }
